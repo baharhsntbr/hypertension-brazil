@@ -73,8 +73,8 @@ document.getElementById('fit').onclick = () => {
 setZoom(1);
 
 function showPage() {
-  const page = { '#leverage-points': 'leverage', '#interventions': 'interventions', '#archetypes': 'archetypes', '#pharmaceutical-interventions': 'pharmaceutical', '#pharmaceutical-discussion': 'pharmaceutical', '#pharma-profit': 'profit', '#pharma-profit-causal-loop': 'profit-diagram', '#programs': 'programs' }[location.hash] ?? 'diagram';
-  for (const id of ['diagram', 'leverage', 'interventions', 'archetypes', 'pharmaceutical', 'profit', 'programs', 'profit-diagram']) {
+  const page = { '#leverage-points': 'leverage', '#interventions': 'interventions', '#archetypes': 'archetypes', '#pharmaceutical-interventions': 'pharmaceutical', '#pharmaceutical-discussion': 'pharmaceutical', '#pharma-profit': 'profit', '#pharma-profit-causal-loop': 'profit-diagram', '#programs': 'programs', '#references': 'references' }[location.hash] ?? 'diagram';
+  for (const id of ['diagram', 'leverage', 'interventions', 'archetypes', 'pharmaceutical', 'profit', 'programs', 'profit-diagram', 'references']) {
     document.getElementById(id + '-page').hidden = id !== page;
     const tab = document.getElementById(id + '-tab');
     if (id === page) tab.setAttribute('aria-current', 'page');
