@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="830" viewBox="0 0 1400 830" role="img" aria-labelledby="profit-title profit-description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="830" viewBox="-80 0 1480 830" role="img" aria-labelledby="profit-title profit-description">
 <title id="profit-title">Pharma Profit Causal Loop</title>
-<desc id="profit-description">The 17 causal links. Prescription Fill and Prescription Refills are separate variables.</desc>
+<desc id="profit-description">The 21 causal links. Prescription Fill and Prescription Refills are separate variables.</desc>
 <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#355981"/></marker></defs>
-<rect width="1400" height="830" fill="#fff"/>
-<rect x="25" y="23" width="335" height="790" rx="22" fill="#f7f0fc" stroke="#bea6d6"/>
+<rect x="-80" width="1480" height="830" fill="#fff"/>
+<rect x="-60" y="23" width="420" height="790" rx="22" fill="#f7f0fc" stroke="#bea6d6"/>
 <rect x="450" y="23" width="925" height="790" rx="22" fill="#f1f8fd" stroke="#a8c6df"/>
 <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="21" font-weight="750" fill="#18263c">
 <text x="192" y="61">Pharmaceutical</text><text x="910" y="61">Primary Care</text>
@@ -25,6 +25,30 @@
 <g class="causal-link" aria-label="Uncontrolled Hypertension + CVD Event"><title>Uncontrolled Hypertension → (+) CVD Event</title><path d="M747 100 H854" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="800" cy="84" r="11" fill="white"/><text x="800" y="90" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">+</text></g>
 <g class="causal-link" aria-label="CVD Event + Need for Chronic Care"><title>CVD Event → (+) Need for Chronic Care</title><path d="M970 129 V162" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="992" cy="144" r="11" fill="white"/><text x="992" y="150" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">+</text></g>
 <g class="causal-link" aria-label="Need for Chronic Care + Primary Care Resources for Hypertension"><title>Need for Chronic Care → (+) Primary Care Resources for Hypertension</title><path d="M970 223 V255" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="992" cy="238" r="11" fill="white"/><text x="992" y="244" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">+</text></g>
+<g class="causal-link" aria-label="Pharma Profit + Affordability">
+<title>Pharma Profit → (+) Affordability</title>
+<path d="M78 781 H-29 Q-37 781 -37 773 V138 Q-37 130 -29 130 H74" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="-37" cy="167" r="9" fill="#fff"/>
+<text x="-37" y="172" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="15" font-weight="750">+</text>
+</g>
+<g class="causal-link" aria-label="Pharma Profit + Availability">
+<title>Pharma Profit → (+) Availability</title>
+<path d="M78 770 H-5 Q-13 770 -13 762 V253 Q-13 245 -5 245 H74" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="-13" cy="282" r="9" fill="#fff"/>
+<text x="-13" y="287" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="15" font-weight="750">+</text>
+</g>
+<g class="causal-link" aria-label="Pharma Profit + Supply Chain Quality">
+<title>Pharma Profit → (+) Supply Chain Quality</title>
+<path d="M78 759 H19 Q11 759 11 751 V368 Q11 360 19 360 H74" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="11" cy="397" r="9" fill="#fff"/>
+<text x="11" y="402" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="15" font-weight="750">+</text>
+</g>
+<g class="causal-link" aria-label="Pharma Profit + Treatment Effectiveness">
+<title>Pharma Profit → (+) Treatment Effectiveness</title>
+<path d="M78 748 H43 Q35 748 35 740 V658 Q35 650 43 650 H74" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="35" cy="687" r="9" fill="#fff"/>
+<text x="35" y="692" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="15" font-weight="750">+</text>
+</g>
 <rect x="78" y="101" width="224" height="58" rx="12" fill="#f0e7fb" stroke="#a2b3c8"/>
 <text x="190" y="136.0" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Affordability</text>
 <rect x="78" y="216" width="224" height="58" rx="12" fill="#f0e7fb" stroke="#a2b3c8"/>
