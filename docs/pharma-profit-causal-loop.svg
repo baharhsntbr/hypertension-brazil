@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="830" viewBox="-80 0 1480 830" role="img" aria-labelledby="profit-title profit-description">
 <title id="profit-title">Pharma Profit Causal Loop</title>
-<desc id="profit-description">The 20 causal links include one Prescription Refill variable.</desc>
+<desc id="profit-description">The 21 causal links include one Prescription Refill variable.</desc>
 <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#355981"/></marker></defs>
 <rect x="-80" width="1480" height="830" fill="#fff"/>
 <rect x="-60" y="23" width="420" height="790" rx="22" fill="#f7f0fc" stroke="#bea6d6"/>
@@ -14,6 +14,12 @@
 <g class="causal-link" aria-label="Treatment Effectiveness − Barriers to Treatment"><title>Treatment Effectiveness → (−) Barriers to Treatment</title><path d="M302 650 C402 630 424 395 519 325" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="419" cy="506" r="11" fill="white"/><text x="419" y="512" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
 <g class="causal-link" aria-label="Barriers to Treatment − Treatment Adherence"><title>Barriers to Treatment → (−) Treatment Adherence</title><path d="M635 271 V232" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="655" cy="251" r="11" fill="white"/><text x="655" y="257" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
 <g class="causal-link" aria-label="Treatment Adherence − Uncontrolled Hypertension"><title>Treatment Adherence → (−) Uncontrolled Hypertension</title><path d="M635 171 V132" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="656" cy="150" r="11" fill="white"/><text x="656" y="156" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
+<g class="causal-link" aria-label="Treatment Adherence + Prescription Refill">
+<title>Treatment Adherence → (+) Prescription Refill</title>
+<path d="M747 210 C760 210 774 226 774 251 V671 Q774 694 797 694 H1138 Q1160 694 1160 672 V658" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="960" cy="694" r="11" fill="white"/>
+<text x="960" y="700" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">+</text>
+</g>
 <g class="causal-link" aria-label="Prescription Refill + Pharma Profit"><title>Prescription Refill → (+) Pharma Profit</title><path d="M1210 654 V745 Q1210 765 1190 765 H306" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="430" cy="747" r="11" fill="white"/><text x="430" y="753" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">+</text></g>
 <g class="causal-link" aria-label="Available Primary Care Capacity − Barriers to Treatment"><title>Available Primary Care Capacity → (−) Barriers to Treatment</title><path d="M858 384 C809 369 789 305 751 300" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="810" cy="345" r="11" fill="white"/><text x="810" y="351" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
 <g class="causal-link" aria-label="Available Primary Care Capacity + Patient Follow-up"><title>Available Primary Care Capacity → (+) Patient Follow-up</title><path d="M1032 419 C1065 455 1074 473 1094 478" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="1065" cy="443" r="11" fill="white"/><text x="1065" y="449" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">+</text></g>
