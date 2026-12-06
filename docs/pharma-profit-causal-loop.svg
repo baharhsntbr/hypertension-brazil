@@ -142,5 +142,13 @@
 <tspan x="1065" y="551">Primary Care Capacity</tspan>
 <tspan x="1065" y="565">Balancing Loop</tspan>
 </text></g>
+<g class="feedback-loop-label"><title>Pharmaceutical Profit–Primary Care Follow-up Reinforcing Loop (R)</title>
+<circle cx="445" cy="620" r="14" fill="#fff" stroke="#355981" stroke-width="1.5"/>
+<text x="445" y="625" aria-hidden="true" font-size="15" font-weight="750">R</text>
+<text aria-hidden="true" font-size="11.5" font-weight="650">
+<tspan x="445" y="651">Pharmaceutical Profit–</tspan>
+<tspan x="445" y="665">Primary Care Follow-up</tspan>
+<tspan x="445" y="679">Reinforcing Loop</tspan>
+</text></g>
 </g>
 </svg>
