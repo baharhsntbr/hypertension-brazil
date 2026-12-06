@@ -130,12 +130,12 @@
 </g>
 <g class="feedback-loop-labels" text-anchor="middle" font-family="system-ui,sans-serif" fill="#18263c">
 <g class="feedback-loop-label"><title>Hypertension–Primary Care Capacity Balancing Loop (B)</title>
-<circle cx="800" cy="171" r="14" fill="#fff" stroke="#355981" stroke-width="1.5"/>
-<text x="800" y="176" aria-hidden="true" font-size="15" font-weight="750">B</text>
+<circle cx="800" cy="124" r="14" fill="#fff" stroke="#355981" stroke-width="1.5"/>
+<text x="800" y="129" aria-hidden="true" font-size="15" font-weight="750">B</text>
 <text aria-hidden="true" font-size="11.5" font-weight="650">
-<tspan x="800" y="202">Hypertension–</tspan>
-<tspan x="800" y="216">Primary Care Capacity</tspan>
-<tspan x="800" y="230">Balancing Loop</tspan>
+<tspan x="800" y="155">Hypertension–</tspan>
+<tspan x="800" y="169">Primary Care Capacity</tspan>
+<tspan x="800" y="183">Balancing Loop</tspan>
 </text></g>
 <g class="feedback-loop-label"><title>Patient Workload–Primary Care Capacity Balancing Loop (B)</title>
 <circle cx="1065" cy="506" r="14" fill="#fff" stroke="#355981" stroke-width="1.5"/>
