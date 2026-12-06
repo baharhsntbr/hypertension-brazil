@@ -153,5 +153,13 @@
 <tspan x="445" y="665">Primary Care Follow-up</tspan>
 <tspan x="445" y="679">Reinforcing Loop</tspan>
 </text></g>
+<g class="feedback-loop-label"><title>B3 – Treatment Adherence–Primary Care Capacity Balancing Loop</title>
+<circle cx="850" cy="507" r="14" fill="#fff" stroke="#355981" stroke-width="1.5"/>
+<text x="850" y="512" aria-hidden="true" font-size="15" font-weight="750">B3</text>
+<text aria-hidden="true" font-size="11.5" font-weight="650">
+<tspan x="850" y="538">Treatment Adherence–</tspan>
+<tspan x="850" y="552">Primary Care Capacity</tspan>
+<tspan x="850" y="566">Balancing Loop</tspan>
+</text></g>
 </g>
 </svg>
