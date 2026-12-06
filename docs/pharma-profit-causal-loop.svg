@@ -31,7 +31,7 @@
 <rect x="78" y="331" width="224" height="58" rx="12" fill="#f0e7fb" stroke="#a2b3c8"/>
 <text x="190" y="366.0" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Supply Chain Quality</text>
 <rect x="78" y="446" width="224" height="58" rx="12" fill="#f0e7fb" stroke="#a2b3c8"/>
-<text x="190" y="481.0" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Treatment Effectiveness</text>
+<text x="190" y="477" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Treatment Effectiveness</text>
 <rect x="523" y="271" width="224" height="58" rx="12" fill="#152844" stroke="#a2b3c8"/>
 <text x="635" y="306.0" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="18" font-weight="650">Barriers to Treatment</text>
 <rect x="523" y="446" width="224" height="58" rx="12" fill="#edf4ff" stroke="#a2b3c8"/>
@@ -86,5 +86,18 @@
 <tspan x="54" dy="0">Supplier diversification to reduce dependence on</tspan>
 <tspan x="54" dy="12">international pharmaceutical markets.</tspan>
 </text></a>
+</g>
+
+<g id="medication-citations" font-family="system-ui,sans-serif" font-size="12" fill="#18263c">
+<text x="190" y="179" text-anchor="middle" font-size="11.5">Out-of-Pocket Payment vs. <a href="https://doi.org/10.1186/s12889-019-8095-0" target="_blank" rel="noopener noreferrer" fill="#174c89" text-decoration="underline">Patient Assistance Budget</a></text>
+<a href="https://doi.org/10.11606/S1518-8787.2017051007062" target="_blank" rel="noopener noreferrer" aria-label="Reduction in regional pharmaceutical resource disparities."><text x="58" y="291" font-size="11.5" fill="#174c89" text-decoration="underline">
+<tspan x="58" dy="0">• Reduction in regional pharmaceutical resource</tspan>
+<tspan x="58" dy="12">  disparities.</tspan>
+</text></a>
+<a href="https://webatendimento.saude.gov.br/faq/esusaf" target="_blank" rel="noopener noreferrer" aria-label="Strengthening of medicine stock monitoring and replenishment."><text x="58" y="318" font-size="11.5" fill="#174c89" text-decoration="underline">
+<tspan x="58" dy="0">• Strengthening of medicine stock monitoring and</tspan>
+<tspan x="58" dy="12">  replenishment.</tspan>
+</text></a>
+<text x="190" y="496" text-anchor="middle">Regimen Complexity</text>
 </g>
 </svg>
