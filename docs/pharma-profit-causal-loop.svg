@@ -11,7 +11,7 @@
 <g class="causal-link" aria-label="Affordability − Barriers to Treatment"><title>Affordability → (−) Barriers to Treatment</title><path d="M302 130 C402 130 431 221 519 274" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="408" cy="181" r="11" fill="white"/><text x="408" y="187" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
 <g class="causal-link" aria-label="Availability − Barriers to Treatment"><title>Availability → (−) Barriers to Treatment</title><path d="M302 245 C397 245 456 264 519 289" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="404" cy="250" r="11" fill="white"/><text x="404" y="256" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
 <g class="causal-link" aria-label="Supply Chain Quality − Barriers to Treatment"><title>Supply Chain Quality → (−) Barriers to Treatment</title><path d="M302 360 C401 360 438 322 519 308" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="405" cy="344" r="11" fill="white"/><text x="405" y="350" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
-<g class="causal-link" aria-label="Treatment Effectiveness − Barriers to Treatment"><title>Treatment Effectiveness → (−) Barriers to Treatment</title><path d="M302 475 C397 468 435 363 519 325" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="417" cy="413" r="11" fill="white"/><text x="417" y="419" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
+<g class="causal-link" aria-label="Treatment Effectiveness − Barriers to Treatment"><title>Treatment Effectiveness → (−) Barriers to Treatment</title><path d="M302 650 C402 630 424 395 519 325" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="419" cy="506" r="11" fill="white"/><text x="419" y="512" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
 <g class="causal-link" aria-label="Barriers to Treatment − Treatment Adherence"><title>Barriers to Treatment → (−) Treatment Adherence</title><path d="M635 329 V443" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="655" cy="387" r="11" fill="white"/><text x="655" y="393" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
 <g class="causal-link" aria-label="Treatment Adherence − Uncontrolled Hypertension"><title>Treatment Adherence → (−) Uncontrolled Hypertension</title><path d="M635 504 V603" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="656" cy="553" r="11" fill="white"/><text x="656" y="559" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">−</text></g>
 <g class="causal-link" aria-label="Patient Follow-up + Prescription Refills"><title>Patient Follow-up → (+) Prescription Refills</title><path d="M1322 485 H1347 Q1360 485 1360 501 V747 Q1360 765 1340 765 H751" fill="none" stroke="#355981" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="1195" cy="750" r="11" fill="white"/><text x="1195" y="756" font-size="18" font-weight="750" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif">+</text></g>
@@ -30,8 +30,8 @@
 <text x="190" y="251.0" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Availability</text>
 <rect x="78" y="331" width="224" height="58" rx="12" fill="#f0e7fb" stroke="#a2b3c8"/>
 <text x="190" y="366.0" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Supply Chain Quality</text>
-<rect x="78" y="446" width="224" height="58" rx="12" fill="#f0e7fb" stroke="#a2b3c8"/>
-<text x="190" y="477" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Treatment Effectiveness</text>
+<rect x="78" y="621" width="224" height="58" rx="12" fill="#f0e7fb" stroke="#a2b3c8"/>
+<text x="190" y="656" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Treatment Effectiveness</text>
 <rect x="523" y="271" width="224" height="58" rx="12" fill="#152844" stroke="#a2b3c8"/>
 <text x="635" y="306.0" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="18" font-weight="650">Barriers to Treatment</text>
 <rect x="523" y="446" width="224" height="58" rx="12" fill="#edf4ff" stroke="#a2b3c8"/>
@@ -59,7 +59,7 @@
 <rect x="78" y="736" width="224" height="58" rx="12" fill="#5b328a" stroke="#a2b3c8"/>
 <text x="190" y="771.0" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="18" font-weight="650">Pharma Profit</text>
 
-<g id="supply-citations" font-family="system-ui,sans-serif">
+<g transform="translate(0,-114)" id="supply-citations" font-family="system-ui,sans-serif">
 <text x="44" y="524" font-size="13" font-weight="700" fill="#422763">Supply Chain Management Quality</text>
 <a href="https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/faq" target="_blank" rel="noopener noreferrer" aria-label="Improvement in medicine distribution coordination between SUS management levels."><text x="54" y="539" font-size="11.5" fill="#174c89" text-decoration="underline">
 <tspan x="54" dy="0">Improvement in medicine distribution coordination</tspan>
@@ -98,6 +98,6 @@
 <tspan x="58" dy="0">• Strengthening of medicine stock monitoring and</tspan>
 <tspan x="58" dy="12">  replenishment.</tspan>
 </text></a>
-<text x="190" y="496" text-anchor="middle">Regimen Complexity</text>
+<text x="190" y="701" text-anchor="middle">Regimen Complexity</text>
 </g>
 </svg>
