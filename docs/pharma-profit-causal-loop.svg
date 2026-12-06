@@ -58,4 +58,33 @@
 <text x="635" y="771.0" text-anchor="middle" fill="#18263c" font-family="system-ui,sans-serif" font-size="16" font-weight="650">Prescription Refills</text>
 <rect x="78" y="736" width="224" height="58" rx="12" fill="#5b328a" stroke="#a2b3c8"/>
 <text x="190" y="771.0" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="18" font-weight="650">Pharma Profit</text>
+
+<g id="supply-citations" font-family="system-ui,sans-serif">
+<text x="44" y="524" font-size="13" font-weight="700" fill="#422763">Supply Chain Management Quality</text>
+<a href="https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/faq" target="_blank" rel="noopener noreferrer" aria-label="Improvement in medicine distribution coordination between SUS management levels."><text x="54" y="539" font-size="11.5" fill="#174c89" text-decoration="underline">
+<tspan x="54" dy="0">Improvement in medicine distribution coordination</tspan>
+<tspan x="54" dy="12">between SUS management levels.</tspan>
+</text></a>
+<a href="https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/medicamentos-e-insumos-de-aquisicao-descentralizada/faq" target="_blank" rel="noopener noreferrer" aria-label="Strengthening of local pharmaceutical procurement."><text x="54" y="565" font-size="11.5" fill="#174c89" text-decoration="underline">
+<tspan x="54" dy="0">Strengthening of local pharmaceutical</tspan>
+<tspan x="54" dy="12">procurement.</tspan>
+</text></a>
+<a href="https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13021.htm" target="_blank" rel="noopener noreferrer" aria-label="Assurance of the presence of responsible pharmacists."><text x="54" y="591" font-size="11.5" fill="#174c89" text-decoration="underline">
+<tspan x="54" dy="0">Assurance of the presence of responsible</tspan>
+<tspan x="54" dy="12">pharmacists.</tspan>
+</text></a>
+<a href="https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/faq" target="_blank" rel="noopener noreferrer" aria-label="Improvement in medicine storage infrastructure in SUS."><text x="54" y="617" font-size="11.5" fill="#174c89" text-decoration="underline">
+<tspan x="54" dy="0">Improvement in medicine storage infrastructure in</tspan>
+<tspan x="54" dy="12">SUS.</tspan>
+</text></a>
+<text x="44" y="648" font-size="13" font-weight="700" fill="#422763">Distribution Reliability</text>
+<a href="https://www.gov.br/saude/pt-br/composicao/sectics/pdp" target="_blank" rel="noopener noreferrer" aria-label="Strengthening of domestic pharmaceutical supplier reliability."><text x="54" y="663" font-size="11.5" fill="#174c89" text-decoration="underline">
+<tspan x="54" dy="0">Strengthening of domestic pharmaceutical supplier</tspan>
+<tspan x="54" dy="12">reliability.</tspan>
+</text></a>
+<a href="https://doi.org/10.1787/cc235a9c-en" target="_blank" rel="noopener noreferrer" aria-label="Supplier diversification to reduce dependence on international pharmaceutical markets."><text x="54" y="689" font-size="11.5" fill="#174c89" text-decoration="underline">
+<tspan x="54" dy="0">Supplier diversification to reduce dependence on</tspan>
+<tspan x="54" dy="12">international pharmaceutical markets.</tspan>
+</text></a>
+</g>
 </svg>
